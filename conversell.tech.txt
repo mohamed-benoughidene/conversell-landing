@@ -1,0 +1,47 @@
+;;
+;; Domain:     conversell.tech.
+;; Exported:   2026-06-11 23:57:38
+;;
+;; This file is intended for use for informational and archival
+;; purposes ONLY and MUST be edited before use on a production
+;; DNS server.  In particular, you must:
+;;   -- update the SOA record with the correct authoritative name server
+;;   -- update the SOA record with the contact e-mail address information
+;;   -- update the NS record(s) with the authoritative name servers for this domain.
+;;
+;; For further information, please consult the BIND documentation
+;; located on the following website:
+;;
+;; http://www.isc.org/
+;;
+;; And RFC 1035:
+;;
+;; http://www.ietf.org/rfc/rfc1035.txt
+;;
+;; Please note that we do NOT offer technical support for any use
+;; of this zone data, the BIND name server, or any other third-party
+;; DNS software.
+;;
+;; Use at your own risk.
+;; SOA Record
+conversell.tech	3600	IN	SOA	corey.ns.cloudflare.com. dns.cloudflare.com. 2053288885 10000 2400 604800 3600
+
+;; NS Records
+conversell.tech.	86400	IN	NS	corey.ns.cloudflare.com.
+conversell.tech.	86400	IN	NS	fish.ns.cloudflare.com.
+
+;; CNAME Records
+conversell.tech.	1	IN	CNAME	conversell.pages.dev. ; cf_tags=cf-proxied:true
+
+;; MX Records
+conversell.tech.	1	IN	MX	34 route3.mx.cloudflare.net.
+conversell.tech.	1	IN	MX	11 route2.mx.cloudflare.net.
+conversell.tech.	1	IN	MX	38 route1.mx.cloudflare.net.
+notifications.conversell.tech.	3600	IN	MX	10 inbound-smtp.eu-west-1.amazonaws.com.
+send.notifications.conversell.tech.	3600	IN	MX	10 feedback-smtp.eu-west-1.amazonses.com.
+
+;; TXT Records
+cf2024-1._domainkey.conversell.tech.	1	IN	TXT	"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k" "m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB"
+conversell.tech.	1	IN	TXT	"v=spf1 include:_spf.mx.cloudflare.net ~all"
+resend._domainkey.notifications.conversell.tech.	3600	IN	TXT	"p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC/kIV8wXnrRROWcJ9l2uiN9byCS0SRpswS6L4NRQR7xODWSSY/2a0kCrXgOI0di9ezee4ePBpdovnwLDsarQE0V9tONcEyv63l/sIwJJy0LeyQ/mYn/aBhVWD0MUsD4k3lq6kbA60D+u+ldhiBuCoREmRQqbVVeQRrmRwgmV+sdQIDAQAB"
+send.notifications.conversell.tech.	3600	IN	TXT	"v=spf1 include:amazonses.com ~all"

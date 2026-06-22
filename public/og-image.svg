@@ -1,0 +1,11 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#2882E9"/>
+  <rect x="60" y="48" width="1080" height="534" rx="30" fill="rgba(255,255,255,0.08)"/>
+  <rect x="100" y="265" width="32" height="32" rx="6" fill="#17181A"/>
+  <rect x="108" y="275" width="16" height="14" rx="4" fill="white"/>
+  <text x="148" y="290" font-family="'DM Sans', Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="2.8" fill="#FFFFFF">CONVERSELL</text>
+  <text x="100" y="370" font-family="'DM Sans', Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.56" fill="#FFFFFF">Your autonomous sales agent</text>
+  <text x="100" y="435" font-family="'DM Sans', Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.56" fill="#FFFFFF">for WordPress</text>
+  <text x="100" y="490" font-family="'DM Sans', Arial, sans-serif" font-size="22" font-weight="400" fill="rgba(255,255,255,0.85)">AI agent that engages every store visitor 24/7 — answers questions,</text>
+  <text x="100" y="522" font-family="'DM Sans', Arial, sans-serif" font-size="22" font-weight="400" fill="rgba(255,255,255,0.85)">qualifies leads, and books demos.</text>
+</svg>

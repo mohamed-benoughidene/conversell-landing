@@ -1,0 +1,46 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://conversell.tech/sitemap.xml
+
+# Content Signals — agent content usage preferences
+# ai-train=no: Do not train AI models on this content
+# search=yes: Allow indexing and search
+# ai-input=no: Do not use as input for AI responses
+Content-Signal: ai-train=no, search=yes, ai-input=no

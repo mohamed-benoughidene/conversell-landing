@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agentskills.io/schema/v0.2.0",
+  "skills": [
+    {
+      "name": "llms.txt",
+      "type": "context",
+      "description": "Curated product overview and key pages for AI consumption",
+      "url": "https://conversell.tech/llms.txt",
+      "sha256": "e7f3aa51a09823cce9fb9f54e8a8fad3eb7f987545c63bb7db3a9cbf597fea4c"
+    },
+    {
+      "name": "sitemap.xml",
+      "type": "discovery",
+      "description": "Site structure and page index",
+      "url": "https://conversell.tech/sitemap.xml",
+      "sha256": "5ca9f45094c3f4db25709bc1c9c1cc0e6ac1de271b87744af7ad3b0a44d2bf50"
+    },
+    {
+      "name": "api-catalog",
+      "type": "discovery",
+      "description": "API endpoints and documentation links",
+      "url": "https://conversell.tech/.well-known/api-catalog",
+      "sha256": "43a2288ae454d4df5ed518905048f77c7db71c44ca4c130b994acc4ac662d3cf"
+    }
+  ]
+}

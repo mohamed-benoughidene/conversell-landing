@@ -1,0 +1,20 @@
+# Conversell
+
+> AI shopping assistant for WooCommerce stores. Engages every visitor 24/7, reads 21 behavioral signals, and converts browsers into buyers.
+
+Conversell is a WordPress plugin that adds an AI-powered chat widget to WooCommerce stores. It uses behavioral signals (dwell time, exit intent, scroll confusion, product comparison, cart hesitation, and more) to understand visitor intent and provide personalized shopping assistance. The plugin is free; paid AI credit subscriptions are available via the WordPress dashboard.
+
+## Key Pages
+
+- [Homepage](https://conversell.tech) — Product overview, features, and pricing
+- [WordPress Plugin Directory](https://wordpress.org/plugins/conversell/) — Install from WordPress.org
+
+## Platform
+
+- WordPress plugin (PHP 8.1+)
+- WooCommerce 9.0+
+- Convex backend for AI inference and behavioral signal processing
+
+## Pricing
+
+The plugin is free. Subscription tiers (per-transaction, for AI credits) are available from the WordPress dashboard after installation.

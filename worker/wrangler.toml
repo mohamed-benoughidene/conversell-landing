@@ -1,0 +1,12 @@
+name = "conversell-notify"
+main = "index.ts"
+compatibility_date = "2024-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "conversell-subscribers"
+database_id = "a6aaa355-44ff-4c82-8961-a8d7df0a6460"
+
+[vars]
+ALLOWED_ORIGIN = "https://conversell.tech"
+RESEND_FROM = "Conversell <support@notifications.conversell.tech>"
